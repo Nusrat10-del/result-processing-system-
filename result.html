@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Details</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Student Result Details</h1>
+    {% for r in result %}
+    <div class="card">
+        <p><b>Name:</b> {{r[1]}}</p>
+        <p><b>Student ID:</b> {{r[2]}}</p>
+        <p><b>Semester:</b> {{r[3]}}</p>
+        <p>Assignment: {{r[4]}}</p>
+        <p>Class Test: {{r[5]}}</p>
+        <p>Midterm: {{r[6]}}</p>
+        <p>Final: {{r[7]}}</p>
+        <p><b>GPA:</b> {{r[8]}}</p>
+    </div>
+    {% endfor %}
+</body>
+</html>
